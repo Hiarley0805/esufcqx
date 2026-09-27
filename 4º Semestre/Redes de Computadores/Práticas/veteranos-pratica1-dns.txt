@@ -1,0 +1,13 @@
+Prática INDIVIDUAL de consulta DNS com distribuição geográfica
+1. Abra um terminal (linux) ou linha de comando (windows).
+2. Chame o programa 'nslookup'.
+3. Use o comando 'server' para descobrir o servidor DNS da sua rede e anote o IP dele.
+4. Consulte um nome de máquina à sua escolha* e guarde o nome da máquina e todos os seus IPs.
+5. Altere o servidor DNS usado com o comando 'server <ip>', trocando <ip> pelo IP de um servidor DNS público de outro país.
+6. Consulte novamente o mesmo nome de máquina usado no passo 4 para obter algum IP DIFERENTE do obtido no passo 4 e anote todos os IPs (caso a lista de IPs seja a mesma, isto é, tenha os mesmos IPs mesmo que eles estejam em ordem diferente, use outro nome de máquina, digite 'exit' e volte ao passo 2).
+7. Anote o nome da máquina na planilha** ao lado do seu nome, conferindo se outro aluno já usou o mesmo nome de máquina. Se alguém já tiver usado, escolha outro nome, digite 'exit' e volte ao passo 2.
+8. Envie as descobertas ao professor por e-mail***, com o assunto "Prática 1", colocando no corpo da mensagem o seu nome completo, o servidor DNS inicial (passo 3), o nome da máquina usado (usado nos passos 4 e 6, que deve ser o mesmo em ambos), a lista de IPs descoberta inicialmente (passo 4), o servidor DNS alternativo (passo 5) e a lista de IPs descoberta ao final (passo 6). Não coloque nenhum anexo na mensagem.
+---
+* - O nome de máquina escolhido não pode ter a palavra 'google'.
+** - https://docs.google.com/spreadsheets/d/13rsvugnwJSzRyKwMaho0nfqnjdj6lwtFUrH9vktjvKw
+*** - Envie o e-mail para arthur@ufc.br até o dia 15 de Setembro. Não use anexos no e-mail nem use I.A. para fazer a prática ou a prática não será corrigida. Não edite os dados de outro aluno, cada um só deve usar a própria conta para editar o nome da sua consulta. A prática só será corrigida após o prazo de entrega. Em caso de cópia (seja de outro aluno, da Internet ou usando I.A.) ou caso algum aluno tenha feito a sua prática com outro aluno, todos os envolvidos ficarão com a nota ZERO.
