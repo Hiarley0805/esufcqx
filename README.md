@@ -109,8 +109,8 @@ Status:| Disciplina: | Nota: | Professor:
 Status:| Disciplina: | Nota: | Professor:
 :---:|:---|:---:|:---
 🚧 | Projeto Detalhado de Software | -- | Paulyne Matthews Juca
-🚧 | Fundamentos de Banco de Dados | -- | Regis Pires Magalhaes
-🚧 | Gerência de Configuração | -- | Sidartha Azevedo Lobo de Carvalho
+🚧 | Fundamentos de Banco de Dados | -- | <a href="https://github.com/regispires" target="_blank">Regis Pires Magalhaes</a>
+🚧 | Gerência de Configuração | -- | <a href="https://github.com/silobocarvalho" target="_blank">Sidartha Azevedo Lobo de Carvalho</a>
 ✔️ | Redes de Computadores | 8.5 | Arthur de Castro Callado
 🚧 | Projeto Integrado em Engenharia de Software I | -- | Rainara Maia Carvalho
 
